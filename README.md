@@ -2,6 +2,8 @@
 
 Project 02 from *7 projects that prove you can engineer software*. Think Jira or Lark, but the workspace understands what the team is doing. Give it a messy launch brief and it builds the plan. Then someone mentions a delay in chat, and it flags what is slipping and why, without anyone updating a task.
 
+**Live demo:** https://ai-work-os-pzpv.onrender.com (free tier: the first load after idle can take up to a minute, and data resets on restart. Sign in as any demo user.)
+
 ![What you get after the demo](docs/expected-output.jpg)
 
 ## Quick start (Windows, macOS, Linux)
