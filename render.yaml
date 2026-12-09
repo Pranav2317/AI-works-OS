@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-work-os
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/config
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      - key: DEV_LOGIN
+        value: "true"   # demo sign-in; free tier has no disk, so data re-seeds on restart
+      - key: GITHUB_WEBHOOK_SECRET
+        generateValue: true
