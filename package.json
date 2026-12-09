@@ -1,0 +1,36 @@
+{
+  "name": "ai-work-os",
+  "version": "1.0.0",
+  "description": "AI Operating System for Teams: project graph, deterministic health engine, chat-to-risk agents with approval gates, hybrid search, realtime board.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "setup": "npm install && npm run build",
+    "build": "vite build",
+    "start": "node --disable-warning=ExperimentalWarning server/index.ts",
+    "dev": "node --disable-warning=ExperimentalWarning scripts/dev.ts",
+    "reset": "node --disable-warning=ExperimentalWarning scripts/reset.ts",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.ts",
+    "verify": "node --disable-warning=ExperimentalWarning scripts/verify.ts",
+    "bench": "node --disable-warning=ExperimentalWarning scripts/bench.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^5.0.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4"
+  }
+}
